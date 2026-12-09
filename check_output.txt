@@ -1,0 +1,6 @@
+Seven direct measurement and permutation updates agree with the compressed complex density filter.
+K=  32: pilots   9.99, bright fraction 0.2380, parameter RMSE 0.6214, mean record KL 1.969
+K= 128: pilots  21.27, bright fraction 0.1201, parameter RMSE 0.4275, mean record KL 3.950
+K= 512: pilots  43.80, bright fraction 0.0594, parameter RMSE 0.3009, mean record KL 7.705
+K=2048: pilots  89.01, bright fraction 0.0296, parameter RMSE 0.2117, mean record KL 15.542
+Pilot KL term 14.918; observed and labelled record log ratios agree to <1e-7 on every final path.

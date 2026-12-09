@@ -1,0 +1,35 @@
+{
+  "scope": "Redacted excerpts of public tool operations for this problem. Machine paths, unrelated work, session identifiers and duplicate file bodies omitted. Commands use repository-relative paths.",
+  "operations": [
+    {
+      "time_utc": "2026-12-09T10:51:44.847Z",
+      "tool": "apply_patch",
+      "input_excerpt": "Add README.md. Contents in materials.",
+      "output_excerpt": "{}"
+    },
+    {
+      "time_utc": "2026-12-09T10:52:29.130Z",
+      "tool": "apply_patch",
+      "input_excerpt": "Add verify.py. Contents in materials.",
+      "output_excerpt": "{}"
+    },
+    {
+      "time_utc": "2026-12-09T10:52:33.758Z",
+      "tool": "exec_command",
+      "input_excerpt": "python3 -I -B verify.py",
+      "output_excerpt": "Seven direct measurement and permutation updates agree with the compressed complex density filter.\nK=  32: pilots   9.99, bright fraction 0.2380, parameter RMSE 0.6214, mean record KL 1.969\nK= 128: pilots  21.27, bright fraction 0.1201, parameter RMSE 0.4275, mean record KL 3.950\nK= 512: pilots  43.80, bright fraction 0.0594, parameter RMSE 0.3009, mean record KL 7.705\nK=2048: pilots  89.01, bright fraction 0.0296, parameter RMSE 0.2117, mean record KL 15.542\nPilot KL term 14.918; observed and labelled record log ratios agree to <1e-7 on every final path."
+    },
+    {
+      "time_utc": "2026-12-09T10:53:30.652Z",
+      "tool": "apply_patch",
+      "input_excerpt": "Add feedback.md. Contents in materials.",
+      "output_excerpt": "{}"
+    },
+    {
+      "time_utc": "2026-12-09T10:54:41.647Z",
+      "tool": "apply_patch",
+      "input_excerpt": "Add audit.md, log.md. Contents in materials.",
+      "output_excerpt": "{}"
+    }
+  ]
+}

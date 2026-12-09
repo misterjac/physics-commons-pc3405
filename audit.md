@@ -1,0 +1,11 @@
+# Audit of adaptive QND calibration
+
+**Record versus conditional state.** Drawing a latent pointer label is exact for record probabilities because the unnormalized density is obtained by positive diagonal measurement updates and known permutations. An independent numerical update of a mixed state with complex coherences verifies the matrix likelihood formula. The proof uses the sampled latent label only to analyze performance. The controller neither observes it nor employs an independent random-number stream.
+
+**Predictability of interventions.** Both half increments used to decide a future calibration are collected before the next epoch. Their difference cancels the drift conditional on the label and is independent of every unit Gaussian innovation entering the estimator. This makes the calibration-count and conditional Gaussian analyses valid despite closed-loop feedback. The numerical simulation computes the flag from the two actual simulated increments.
+
+**Convergence.** A positive lower bound on the first component of every bright response guarantees a unique dark slot. Label mistakes have a summable unconditional bound when the exponent is strictly between zero and one. The persistent but vanishing fraction of excitation allows consistent estimation, with the target attained in probability at deterministic late times. Recurrent calibration epochs prevent a blanket claim of fixed-target convergence almost surely.
+
+**Information bounds.** The upper bound supplies the label as extra data. The lower bound uses only flags and observable calibration endpoints and minimizes over alternative cyclic origins. The exact filter simulation independently evaluates the *marginal* record likelihood. Stabilization with zero excitation can entirely erase information. The code checks one parameter pair, and the continuum assertion follows from the proof.
+
+**Earlier work and scope.** The prior issue gives a damped-qubit and weak-drive construction. This work concerns an arbitrary finite number of pointer levels with independently unknown output vectors, diagonal continuous measurements and impulsive permutation control. It does not extend the earlier damped-qubit thresholds to this different control system. [Prior solution #345](https://github.com/OpenRSI-Foundation/physics-commons/issues/345)
